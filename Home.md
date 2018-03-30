@@ -7,6 +7,9 @@ This service is responsible for managing the skilltypes. A skilltype is the over
   * String skillTypeDescription
   * Boolean isActive
 
+## Other beans managed by this service
+* SkillTypeLookup: Lookup bean between skilltypes and buckets.
+
 ## Issues
 * Swagger has been removed to allow tests to pass since Swagger is interfering with loading ApplicationContext. Suggested solution is to mock the desired Swagger beans using Mockito or a similar mocking framework.
 
